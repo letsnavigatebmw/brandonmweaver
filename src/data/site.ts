@@ -14,7 +14,7 @@ export const person = {
   execBio: '/Brandon_M_Weaver_Executive_Bio.pdf',
   formspree: 'https://formspree.io/f/mzdkjkpa',
   description:
-    'Brandon M. Weaver is a commercial executive and brand builder with 20+ years across spirits, luxury hospitality, travel and real estate technology. Former COO of Bonotel, GM of Stillhouse Spirits, CCO of Lacure and Founder of Aperture Hospitality.',
+    'Brandon M. Weaver is Founder & CEO of AllHotels, an online hotel booking platform, and a commercial executive with 20+ years across spirits, luxury hospitality, travel and real estate technology. Former COO of Bonotel, GM of Stillhouse Spirits, CCO of Lacure and Founder of Aperture Hospitality.',
 };
 
 export const stats = [
@@ -25,6 +25,7 @@ export const stats = [
 ];
 
 export const logos = [
+  { name: 'AllHotels', src: '/logos/allhotels.png', h: 20 },
   { name: 'Diageo', src: '/logos/diageo.png', h: 22 },
   { name: 'Bonotel Exclusive Travel', src: '/logos/bonotel.png', h: 34 },
   { name: 'Sonder', src: '/logos/sonder.png', h: 26 },
@@ -70,6 +71,21 @@ export type Role = {
 };
 
 export const roles: Role[] = [
+  {
+    company: 'AllHotels',
+    place: 'Los Angeles',
+    years: '2026 – Present',
+    title: 'Founder & CEO',
+    headline: 'Founded an online hotel booking platform that brings hotels worldwide into one place. All the hotels, none of the hassle.',
+    summary:
+      'CEO and Founder of AllHotels, an online hotel booking platform that brings hotels from around the world into one place so travelers can compare prices and book the right stay. As CEO, I set company strategy and lead product, hotel partnerships, brand and customer experience.',
+    bullets: [
+      'A comprehensive selection of hotels across the world, from city boutiques and beach resorts to mountain lodges.',
+      'Search compares rates across dates and room types, showing travelers which nights cost less and which rooms offer the best value.',
+      'A free AllHotels membership unlocks discounted prices on thousands of hotels, price drop alerts for upcoming trips and other exclusive travel perks.',
+      'When plans change or something goes wrong, customers can reach a real person anytime, any day of the week.',
+    ],
+  },
   {
     company: 'Aperture Hospitality',
     place: 'Los Angeles',
