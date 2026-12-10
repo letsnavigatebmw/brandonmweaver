@@ -12,7 +12,7 @@ export const person = {
   youtube: 'https://www.youtube.com/@BrandonMWeaver',
   substack: 'https://expandyouraperture.substack.com',
   execBio: '/Brandon_M_Weaver_Executive_Bio.pdf',
-  onePager: 'https://drive.google.com/file/d/1RMcKkrtofs9svrR5cX5f_Hx7SpGpLboY/view?usp=sharing',
+  onePager: 'https://drive.google.com/file/d/1StCd-I04u9rf8ar_LtB5leqYWa5We7Nd/view?usp=sharing',
   formspree: 'https://formspree.io/f/mzdkjkpa',
   description:
     'Brandon M. Weaver is Founder & CEO of AllHotels, an online hotel booking platform, and a commercial executive with 20+ years across spirits, luxury hospitality, travel and real estate technology. Former COO of Bonotel, GM of Stillhouse Spirits, CCO of Lacure and Founder of Aperture Hospitality.',
