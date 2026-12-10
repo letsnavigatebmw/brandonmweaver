@@ -23,7 +23,7 @@ const trackRecord = roles.filter((r) => !['GE Consumer Finance', 'UBS'].includes
         <p class="hero__sub">
           20+ years building and scaling brands across spirits, luxury hospitality, travel and real estate technology.
           COO of Bonotel through its sale to Certares, GM of Stillhouse Spirits and CCO of Lacure.
-          Today I serve as a fractional CCO and CMO through Aperture Hospitality.
+          Today I’m Founder &amp; CEO of AllHotels, an online hotel booking platform.
         </p>
         <div class="hero__cta">
           <a class="btn" href="#contact">Get in touch</a>
@@ -138,6 +138,19 @@ const trackRecord = roles.filter((r) => !['GE Consumer Finance', 'UBS'].includes
         <h2 class="h2">What I’m Building</h2>
       </div>
       <div class="now reveal">
+        <article class="card card--lead">
+          <img class="ah-logo" src="/logos/allhotels.png" alt="AllHotels" width="800" height="141" />
+          <p class="label">Founder &amp; CEO · 2026 – Present</p>
+          <p class="card__title">All the hotels, <em>none</em> of the hassle.</p>
+          <p>An online hotel booking platform that brings hotels from around the world into one place so travelers can compare prices and book the right stay. As CEO, I set company strategy and lead product, hotel partnerships, brand and customer experience.</p>
+          <ul class="ap-who ah-points">
+            <li>Hotels worldwide, from city boutiques and beach resorts to mountain lodges</li>
+            <li>Rates compared across dates and room types to show the best-value nights and rooms</li>
+            <li>Free membership for discounted prices, price drop alerts and travel perks</li>
+            <li>A real person to talk to, anytime, any day of the week</li>
+          </ul>
+          <p class="ah-note">Built on more than 15 years across hotel distribution, property operations and luxury travel, including leadership roles at Bonotel Exclusive Travel, Sonder and Lacure Villas.</p>
+        </article>
         <article class="card">
           <a class="ap-logo" href="https://www.aperturehospitality.com" target="_blank" rel="noopener" aria-label="Aperture Hospitality">
             <svg class="ap-logo__mark" viewBox="0 0 40 40" aria-hidden="true">
@@ -367,6 +380,14 @@ const trackRecord = roles.filter((r) => !['GE Consumer Finance', 'UBS'].includes
   .ap-logo__word { font-family: var(--sans); font-size: 1.0625rem; font-weight: 400; letter-spacing: .42em; margin-right: -.42em; line-height: 1; }
   .ap-logo__sub { font-family: var(--sans); font-size: .59rem; font-weight: 500; letter-spacing: .82em; margin-right: -.82em; line-height: 1; color: var(--ink-3); margin-top: .45rem; }
   .card__title { font-family: var(--serif); font-size: 1.5rem; line-height: 1.1; color: var(--ink); }
+  .card__title em { color: var(--accent); }
+  /* AllHotels: lead card spans the row */
+  .card--lead { grid-column: 1 / -1; }
+  .card--lead .card__title { font-size: clamp(1.75rem, 3vw, 2.25rem); }
+  .ah-logo { height: 26px; width: auto; align-self: flex-start; margin: .3rem 0 .4rem; }
+  :root[data-theme='dark'] .ah-logo { filter: invert(1) hue-rotate(180deg) brightness(1.4); }
+  @media (min-width: 700px) { .ah-points { grid-template-columns: 1fr 1fr; column-gap: 2rem; } }
+  .ah-note { font-size: .9375rem; color: var(--ink-3); }
   .ap-who { list-style: none; margin: 0; padding: .9rem 0 0; border-top: 1px solid var(--rule); display: grid; gap: .35rem; font-size: .9375rem; color: var(--ink); }
   .ap-who li::before { content: '·'; color: var(--accent); font-weight: 700; margin-right: .55rem; }
 
