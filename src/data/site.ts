@@ -12,6 +12,7 @@ export const person = {
   youtube: 'https://www.youtube.com/@BrandonMWeaver',
   substack: 'https://expandyouraperture.substack.com',
   execBio: '/Brandon_M_Weaver_Executive_Bio.pdf',
+  onePager: 'https://drive.google.com/file/d/1RMcKkrtofs9svrR5cX5f_Hx7SpGpLboY/view?usp=sharing',
   formspree: 'https://formspree.io/f/mzdkjkpa',
   description:
     'Brandon M. Weaver is Founder & CEO of AllHotels, an online hotel booking platform, and a commercial executive with 20+ years across spirits, luxury hospitality, travel and real estate technology. Former COO of Bonotel, GM of Stillhouse Spirits, CCO of Lacure and Founder of Aperture Hospitality.',
@@ -95,7 +96,7 @@ export const roles: Role[] = [
     url: 'https://www.aperturehospitality.com',
     headline: 'My advisory practice for hospitality, travel and consumer brands, and the home of The Aperture Papers.',
     summary:
-      'My advisory practice for hospitality, travel and consumer brands, and the home of The Aperture Papers, my writing on AI and business transformation. Aperture has advised CEOs, founders and boards on growth, go-to-market and turnaround challenges.',
+      'My advisory practice for hospitality, travel and consumer brands, and the home of The Aperture Papers, my thought leadership on AI and business transformation. Aperture has advised CEOs, founders and boards on growth, go-to-market and turnaround challenges.',
     bullets: [
       'Advise super-premium mezcal brand Perro Verde on sales and marketing strategy, distributor and importer selection, placement, negotiation and fundraising.',
       'Swarm (2026): built the demand model and phased go-to-market plan for an AI compute marketplace and supported a $3M seed raise.',
