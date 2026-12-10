@@ -73,9 +73,10 @@ export type Role = {
 export const roles: Role[] = [
   {
     company: 'AllHotels',
-    place: 'Los Angeles',
+    place: 'Miami',
     years: '2026 – Present',
     title: 'Founder & CEO',
+    url: 'https://www.allhotels.com',
     headline: 'Founded an online hotel booking platform that brings hotels worldwide into one place. All the hotels, none of the hassle.',
     summary:
       'CEO and Founder of AllHotels, an online hotel booking platform that brings hotels from around the world into one place so travelers can compare prices and book the right stay. As CEO, I set company strategy and lead product, hotel partnerships, brand and customer experience.',
@@ -90,11 +91,11 @@ export const roles: Role[] = [
     company: 'Aperture Hospitality',
     place: 'Los Angeles',
     years: '2018 – Present',
-    title: 'Founder & Principal · Fractional CCO & CMO',
+    title: 'Founder · Advisory Practice',
     url: 'https://www.aperturehospitality.com',
-    headline: 'Fractional CCO and CMO for hospitality, travel and consumer brands, working with CEOs, founders and boards.',
+    headline: 'My advisory practice for hospitality, travel and consumer brands, and the home of The Aperture Papers.',
     summary:
-      'Fractional sales and marketing leadership for hospitality, travel and consumer brands. Aperture works with CEOs, founders and boards as a fractional Chief Commercial or Marketing Officer on growth, go-to-market and turnaround challenges.',
+      'My advisory practice for hospitality, travel and consumer brands, and the home of The Aperture Papers, my writing on AI and business transformation. Aperture has advised CEOs, founders and boards on growth, go-to-market and turnaround challenges.',
     bullets: [
       'Advise super-premium mezcal brand Perro Verde on sales and marketing strategy, distributor and importer selection, placement, negotiation and fundraising.',
       'Swarm (2026): built the demand model and phased go-to-market plan for an AI compute marketplace and supported a $3M seed raise.',

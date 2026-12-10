@@ -139,8 +139,8 @@ const trackRecord = roles.filter((r) => !['GE Consumer Finance', 'UBS'].includes
       </div>
       <div class="now reveal">
         <article class="card card--lead">
-          <img class="ah-logo" src="/logos/allhotels.png" alt="AllHotels" width="800" height="141" />
-          <p class="label">Founder &amp; CEO · 2026 – Present</p>
+          <a class="ah-logo-link" href="https://www.allhotels.com" target="_blank" rel="noopener" aria-label="AllHotels"><img class="ah-logo" src="/logos/allhotels.png" alt="AllHotels" width="800" height="141" /></a>
+          <p class="label">Founder &amp; CEO · Miami · 2026 – Present</p>
           <p class="card__title">All the hotels, <em>none</em> of the hassle.</p>
           <p>An online hotel booking platform that brings hotels from around the world into one place so travelers can compare prices and book the right stay. As CEO, I set company strategy and lead product, hotel partnerships, brand and customer experience.</p>
           <ul class="ap-who ah-points">
@@ -150,6 +150,7 @@ const trackRecord = roles.filter((r) => !['GE Consumer Finance', 'UBS'].includes
             <li>A real person to talk to, anytime, any day of the week</li>
           </ul>
           <p class="ah-note">Built on more than 15 years across hotel distribution, property operations and luxury travel, including leadership roles at Bonotel Exclusive Travel, Sonder and Lacure Villas.</p>
+          <a class="link" href="https://www.allhotels.com" target="_blank" rel="noopener">allhotels.com</a>
         </article>
         <article class="card">
           <a class="ap-logo" href="https://www.aperturehospitality.com" target="_blank" rel="noopener" aria-label="Aperture Hospitality">
@@ -159,13 +160,13 @@ const trackRecord = roles.filter((r) => !['GE Consumer Finance', 'UBS'].includes
             </svg>
             <span class="ap-logo__text"><span class="ap-logo__word">APERTURE</span><span class="ap-logo__sub">HOSPITALITY</span></span>
           </a>
-          <p class="label">Founder & Principal · 2018 – Present</p>
-          <p class="card__title">Fractional CCO &amp; CMO</p>
-          <p>Fractional sales and marketing leadership for hospitality, travel and consumer brands. I work with CEOs, founders and boards to build the plan, lead the team through it and measure the result.</p>
+          <p class="label">Founder · 2018 – Present</p>
+          <p class="card__title">Advisory &amp; The Aperture Papers</p>
+          <p>My advisory practice for hospitality, travel and consumer brands, and the home of The Aperture Papers, where I write on AI, organizational intelligence and business transformation.</p>
           <ul class="ap-who">
-            <li>Hospitality &amp; travel operators</li>
-            <li>Luxury, lifestyle &amp; spirits brands</li>
-            <li>Travel-tech &amp; proptech</li>
+            <li>Advisory for hospitality, travel and consumer brands</li>
+            <li>Tools and frameworks from past engagements</li>
+            <li>The Aperture Papers on AI and business strategy</li>
           </ul>
           <a class="link" href="https://www.aperturehospitality.com" target="_blank" rel="noopener">aperturehospitality.com</a>
         </article>
@@ -384,7 +385,8 @@ const trackRecord = roles.filter((r) => !['GE Consumer Finance', 'UBS'].includes
   /* AllHotels: lead card spans the row */
   .card--lead { grid-column: 1 / -1; }
   .card--lead .card__title { font-size: clamp(1.75rem, 3vw, 2.25rem); }
-  .ah-logo { height: 26px; width: auto; align-self: flex-start; margin: .3rem 0 .4rem; }
+  .ah-logo-link { align-self: flex-start; display: inline-flex; min-height: 44px; align-items: center; }
+  .ah-logo { height: 26px; width: auto; display: block; }
   :root[data-theme='dark'] .ah-logo { filter: invert(1) hue-rotate(180deg) brightness(1.4); }
   @media (min-width: 700px) { .ah-points { grid-template-columns: 1fr 1fr; column-gap: 2rem; } }
   .ah-note { font-size: .9375rem; color: var(--ink-3); }
